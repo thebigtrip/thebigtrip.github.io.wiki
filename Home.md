@@ -1,6 +1,3 @@
 Welcome to the thebigtrip.github.io wiki!
-Goals: 
-- Get CSS worked out check!!!
-- Make it neater check!!!
-- Make it look better
+This is a blog that I am making. It is my first published webpage.
 
